@@ -483,11 +483,10 @@ style = "208 bold"
 
 # Time
 [time]
-disabled = false
+disabled = true
 format = '🕙[\[ $time \]]($style) '
 time_format = "%T"
 style = "bold yellow"
-disabled = true
 
 # Command duration
 [cmd_duration]
