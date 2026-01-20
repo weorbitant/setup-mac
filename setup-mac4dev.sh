@@ -61,7 +61,10 @@ install_cask_if_missing() {
     
     # Not installed, proceed with installation
     log_info "Installing $cask_name..."
-    brew install --cask "$cask_name"
+    if ! brew install --cask "$cask_name"; then
+        log_error "Failed to install cask: $cask_name"
+        return 1
+    fi
 }
 
 # Check if running on macOS
