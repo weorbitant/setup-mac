@@ -49,7 +49,7 @@ install_cask_if_missing() {
     local app_paths=(
         "/Applications/${app_name}.app"
         "/Applications/${app_name//-/.}.app"  # Replace hyphens with dots
-        "/Applications/${app_name//-/ }.app"     # Replace hyphens with spaces
+        "/Applications/${app_name//-/ }.app"  # Replace hyphens with spaces
     )
     
     for app_path in "${app_paths[@]}"; do
