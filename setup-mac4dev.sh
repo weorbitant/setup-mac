@@ -708,7 +708,6 @@ log_info "Installing additional development tools..."
 
 # API testing
 install_cask_if_missing "postman" "Postman"
-install_cask_if_missing "insomnia" "Insomnia"
 
 # Version control GUI
 install_cask_if_missing "sourcetree" "Sourcetree"
